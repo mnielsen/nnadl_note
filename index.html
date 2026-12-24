@@ -60,4 +60,15 @@
 <p><sup>17</sup> You can make a similar argument for justification one level of abstraction up, at the level of countries and ideologies, arguing that a democracy is a better place to develop ASI than an authoritarian country. Unfortunately, this amounts to saying that it's better that a democracy runs humanity first off the cliff. The race being promoted by the frontier labs is the thing shrinking our time as a civilisation to adapt. “Winning” that race doesn't give the time back. The only winning move here is to aim at mutual restraint, no matter how difficult that might appear to achieve. It is genuinely difficult, but vastly less effort has been put into it than into developing AI systems.</p>
 <p><sup>18</sup> See Tal Yarkoni's essay <a href="https://talyarkoni.org/blog/2018/10/02/no-its-not-the-incentives-its-you/">“No, it's not The Incentives—it's you”</a> (2018).</p>
 </div>
+<script>
+// Each note has its own address (#fn3), its marker in the text links to it, and its number links back.
+for (const s of document.querySelectorAll('sup')) {
+  const n = s.textContent.trim(), note = s.closest('.notes'), a = document.createElement('a');
+  a.textContent = n; a.href = (note ? '#fnref' : '#fn') + n;
+  (note ? s.parentElement : a).id = (note ? 'fn' : 'fnref') + n;
+  s.replaceChildren(a);
+}
+const goal = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+if (goal) goal.scrollIntoView();
+</script>
 </body></html>
